@@ -1,12 +1,12 @@
 {
   "appId": "com.nanshan.xyqtoolbox",
   "channel": "stable",
-  "updatedAt": "2026-11-30T11:06:57Z",
+  "updatedAt": "2026-11-30T14:22:58Z",
   "latest": {
-    "version": "0.3.206",
+    "version": "0.3.207",
     "edition": "standard",
     "channel": "stable",
-    "releasedAt": "2026-11-30T11:06:57Z",
+    "releasedAt": "2026-11-30T14:22:58Z",
     "mandatory": false,
     "minShell": "0.3.63",
     "fallback": {
@@ -15,20 +15,21 @@
       "tip": "自动更新失败的机器，请下载对应版本的完整包或 app.asar 单文件，按说明覆盖后重开软件"
     },
     "notes": [
+      "游戏内藏宝阁功能面临移除，藏宝阁买卖交易流程即将迎来重大负优化，具体以正式服放出为准",
       "修复一部分已知问题"
     ],
     "layers": {
       "asar": {
         "format": "asar",
-        "url": "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.206-asar.asar",
+        "url": "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.207-asar.asar",
         "urls": [
-          "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.206-asar.asar",
-          "https://xyq-toolbox-feed.pages.dev/stable/pkg/v0.3.206-asar.asar",
-          "https://cdn.jsdelivr.net/gh/vmdolls/xyq-toolbox-feed@main/feed/stable/pkg/v0.3.206-asar.asar",
-          "https://raw.githubusercontent.com/vmdolls/xyq-toolbox-feed/main/feed/stable/pkg/v0.3.206-asar.asar"
+          "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.207-asar.asar",
+          "https://xyq-toolbox-feed.pages.dev/stable/pkg/v0.3.207-asar.asar",
+          "https://cdn.jsdelivr.net/gh/vmdolls/xyq-toolbox-feed@main/feed/stable/pkg/v0.3.207-asar.asar",
+          "https://raw.githubusercontent.com/vmdolls/xyq-toolbox-feed/main/feed/stable/pkg/v0.3.207-asar.asar"
         ],
-        "size": 13839909,
-        "sha256": "33faf10442f29448d1104388c07e8028c9c1424d1beeba5115e082a17be74b72"
+        "size": 13868554,
+        "sha256": "87e41d1661fbb889ca4445494ecf0b922453dee23bf5078797d41300d0223a72"
       }
     }
   },
@@ -123,6 +124,13 @@
       "size": 13839909,
       "sha256": "33faf10442f29448d1104388c07e8028c9c1424d1beeba5115e082a17be74b72",
       "at": "2026-11-30T11:06:57Z"
+    },
+    {
+      "version": "0.3.207",
+      "layer": "asar",
+      "size": 13868554,
+      "sha256": "87e41d1661fbb889ca4445494ecf0b922453dee23bf5078797d41300d0223a72",
+      "at": "2026-11-30T14:22:58Z"
     }
   ]
 }
