@@ -1,12 +1,12 @@
 {
   "appId": "com.nanshan.xyqtoolbox",
   "channel": "stable",
-  "updatedAt": "2026-12-09T05:33:43Z",
+  "updatedAt": "2026-12-11T12:41:15Z",
   "latest": {
-    "version": "0.3.210",
+    "version": "0.3.211",
     "edition": "standard",
     "channel": "stable",
-    "releasedAt": "2026-12-09T05:33:43Z",
+    "releasedAt": "2026-12-11T12:41:15Z",
     "mandatory": false,
     "minShell": "0.3.63",
     "fallback": {
@@ -15,20 +15,20 @@
       "tip": "自动更新失败的机器，请下载对应版本的完整包或 app.asar 单文件，按说明覆盖后重开软件"
     },
     "notes": [
-      "修复一部分已知问题"
+      "官方资料>藏宝阁（网页版）>新增藏宝阁页面优化工具（油猴插件版，需要自行安装，已附源代码）。不修改官方数据，只是藏宝阁界面美化脚本。"
     ],
     "layers": {
       "asar": {
         "format": "asar",
-        "url": "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.210-asar.asar",
+        "url": "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.211-asar.asar",
         "urls": [
-          "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.210-asar.asar",
-          "https://xyq-toolbox-feed.pages.dev/stable/pkg/v0.3.210-asar.asar",
-          "https://cdn.jsdelivr.net/gh/vmdolls/xyq-toolbox-feed@main/feed/stable/pkg/v0.3.210-asar.asar",
-          "https://raw.githubusercontent.com/vmdolls/xyq-toolbox-feed/main/feed/stable/pkg/v0.3.210-asar.asar"
+          "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.211-asar.asar",
+          "https://xyq-toolbox-feed.pages.dev/stable/pkg/v0.3.211-asar.asar",
+          "https://cdn.jsdelivr.net/gh/vmdolls/xyq-toolbox-feed@main/feed/stable/pkg/v0.3.211-asar.asar",
+          "https://raw.githubusercontent.com/vmdolls/xyq-toolbox-feed/main/feed/stable/pkg/v0.3.211-asar.asar"
         ],
-        "size": 13855542,
-        "sha256": "05333b533d37336465edea42f61ed19a61d3974cb20ab2643762147f0b9b8968"
+        "size": 14997140,
+        "sha256": "4d79c075fb0ff73231bd166b15965a2bd39b319923e0ca05f673300c677695ef"
       }
     }
   },
@@ -137,6 +137,13 @@
       "size": 13855542,
       "sha256": "05333b533d37336465edea42f61ed19a61d3974cb20ab2643762147f0b9b8968",
       "at": "2026-12-09T05:33:43Z"
+    },
+    {
+      "version": "0.3.211",
+      "layer": "asar",
+      "size": 14997140,
+      "sha256": "4d79c075fb0ff73231bd166b15965a2bd39b319923e0ca05f673300c677695ef",
+      "at": "2026-12-11T12:41:15Z"
     }
   ]
 }
