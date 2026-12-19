@@ -1,12 +1,12 @@
 {
   "appId": "com.nanshan.xyqtoolbox",
   "channel": "stable",
-  "updatedAt": "2026-12-19T04:02:10Z",
+  "updatedAt": "2026-12-19T10:12:06Z",
   "latest": {
-    "version": "0.3.212",
+    "version": "0.3.213",
     "edition": "standard",
     "channel": "stable",
-    "releasedAt": "2026-12-19T04:02:10Z",
+    "releasedAt": "2026-12-19T10:12:06Z",
     "mandatory": false,
     "minShell": "0.3.63",
     "fallback": {
@@ -15,20 +15,21 @@
       "tip": "自动更新失败的机器，请下载对应版本的完整包或 app.asar 单文件，按说明覆盖后重开软件"
     },
     "notes": [
+      "资料·角色门派武器总表：造型转换扩为 24 组 48 条（魔族女新增影精灵），孙小圣转棍与光武拓印还原口径按游戏内实测校正",
       "修复一部分已知问题"
     ],
     "layers": {
       "asar": {
         "format": "asar",
-        "url": "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.212-asar.asar",
+        "url": "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.213-asar.asar",
         "urls": [
-          "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.212-asar.asar",
-          "https://xyq-toolbox-feed.pages.dev/stable/pkg/v0.3.212-asar.asar",
-          "https://cdn.jsdelivr.net/gh/vmdolls/xyq-toolbox-feed@main/feed/stable/pkg/v0.3.212-asar.asar",
-          "https://raw.githubusercontent.com/vmdolls/xyq-toolbox-feed/main/feed/stable/pkg/v0.3.212-asar.asar"
+          "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.213-asar.asar",
+          "https://xyq-toolbox-feed.pages.dev/stable/pkg/v0.3.213-asar.asar",
+          "https://cdn.jsdelivr.net/gh/vmdolls/xyq-toolbox-feed@main/feed/stable/pkg/v0.3.213-asar.asar",
+          "https://raw.githubusercontent.com/vmdolls/xyq-toolbox-feed/main/feed/stable/pkg/v0.3.213-asar.asar"
         ],
-        "size": 15222221,
-        "sha256": "c690737ec57426f28b385566f8ae5f751277b5e18f6b04bae5ba17365a19acfe"
+        "size": 15225582,
+        "sha256": "40555cb771f737c823bd8702c436c750f46af9d88e56d69cd30fef8d948f003f"
       }
     }
   },
@@ -151,6 +152,13 @@
       "size": 15222221,
       "sha256": "c690737ec57426f28b385566f8ae5f751277b5e18f6b04bae5ba17365a19acfe",
       "at": "2026-12-19T04:02:10Z"
+    },
+    {
+      "version": "0.3.213",
+      "layer": "asar",
+      "size": 15225582,
+      "sha256": "40555cb771f737c823bd8702c436c750f46af9d88e56d69cd30fef8d948f003f",
+      "at": "2026-12-19T10:12:06Z"
     }
   ]
 }
