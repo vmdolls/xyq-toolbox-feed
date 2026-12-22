@@ -1,12 +1,12 @@
 {
   "appId": "com.nanshan.xyqtoolbox",
   "channel": "stable",
-  "updatedAt": "2026-12-21T12:24:04Z",
+  "updatedAt": "2026-12-22T06:49:42Z",
   "latest": {
-    "version": "0.3.216",
+    "version": "0.3.217",
     "edition": "standard",
     "channel": "stable",
-    "releasedAt": "2026-12-21T12:24:04Z",
+    "releasedAt": "2026-12-22T06:49:42Z",
     "mandatory": false,
     "minShell": "0.3.63",
     "fallback": {
@@ -15,21 +15,20 @@
       "tip": "自动更新失败的机器，请下载对应版本的完整包或 app.asar 单文件，按说明覆盖后重开软件"
     },
     "notes": [
-      "新增「商会免税计算」模块（建店成本、日维护、营业费、免税门槛）",
-      "修复一部分已知问题"
+      "修复收益记账本「1 万梦幻币」换算比例显示错误"
     ],
     "layers": {
       "asar": {
         "format": "asar",
-        "url": "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.216-asar.asar",
+        "url": "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.217-asar.asar",
         "urls": [
-          "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.216-asar.asar",
-          "https://xyq-toolbox-feed.pages.dev/stable/pkg/v0.3.216-asar.asar",
-          "https://cdn.jsdelivr.net/gh/vmdolls/xyq-toolbox-feed@main/feed/stable/pkg/v0.3.216-asar.asar",
-          "https://raw.githubusercontent.com/vmdolls/xyq-toolbox-feed/main/feed/stable/pkg/v0.3.216-asar.asar"
+          "https://mhtools-1301361384.cos.ap-guangzhou.myqcloud.com/stable/pkg/v0.3.217-asar.asar",
+          "https://xyq-toolbox-feed.pages.dev/stable/pkg/v0.3.217-asar.asar",
+          "https://cdn.jsdelivr.net/gh/vmdolls/xyq-toolbox-feed@main/feed/stable/pkg/v0.3.217-asar.asar",
+          "https://raw.githubusercontent.com/vmdolls/xyq-toolbox-feed/main/feed/stable/pkg/v0.3.217-asar.asar"
         ],
-        "size": 15365183,
-        "sha256": "652c1e3b4cabbe0e604712e23d0cb8e8ba42125c37a607c1adeb25f34925b6d8"
+        "size": 15365202,
+        "sha256": "ceef56813eeb7c4573e9c6041c48f5a5f5f3c1f03ad54192e15241a549ed7b17"
       }
     }
   },
@@ -173,6 +172,13 @@
       "size": 15365183,
       "sha256": "652c1e3b4cabbe0e604712e23d0cb8e8ba42125c37a607c1adeb25f34925b6d8",
       "at": "2026-12-21T12:24:04Z"
+    },
+    {
+      "version": "0.3.217",
+      "layer": "asar",
+      "size": 15365202,
+      "sha256": "ceef56813eeb7c4573e9c6041c48f5a5f5f3c1f03ad54192e15241a549ed7b17",
+      "at": "2026-12-22T06:49:42Z"
     }
   ]
 }
